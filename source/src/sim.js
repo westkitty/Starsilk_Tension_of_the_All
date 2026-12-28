@@ -73,10 +73,12 @@ function createSim(){
   const rot=(A,B,a)=>{const c=Math.cos(a),s=Math.sin(a);return[A.map((x,i)=>x*c+B[i]*s),B.map((x,i)=>x*c-A[i]*s)]};
   S.lk=[S.base.ly,S.base.lp,S.base.ro];[F,R]=rot(F,R,S.base.ly);[F,U]=rot(F,U,S.base.lp);[R,U]=rot(R,U,ro);
   const c=S.phase==='collapse'?S.ct:0;
+  // the infall is felt in the frame: a fine tremor that grows with it and dies with the light. Reduced motion has none.
+  if(c&&!S.gentle){const i=clamp((c-9)/2.6,0,1),k=.0042*sm(.15,1,i)*Math.exp(-Math.max(c-11.6,0)*3.2);if(k>1e-6){const x=k*(Math.sin(c*41)+.6*Math.sin(c*67+1)),y=k*(Math.sin(c*47+2)+.6*Math.sin(c*73));[F,R]=rot(F,R,x);[F,U]=rot(F,U,y)}}
   const ext=c?Math.pow(clamp((c-5)/4,0,1),2.1):0, inf=clamp((c-9)/2.6,0,1), fall=Math.pow(inf,2.4);
   return{C,F,R,U,d:n,foc:2.54,t:S.t,reveal:Math.max(S.reveal,S.returned>=0&&!c?.165*sm(1,9,S.t-S.returned)*(1-sm(6,20,n)):0),ext,inf,fall,
    sr:c?Math.max(1-fall,0):1, lum:c?1-sm(.88,.985,inf):1, hole:c?.30*sm(.86,1,inf):0, ember:c?sm(.9,1,inf)*Math.exp(-Math.max(c-11.6,0)*.30):0,
-   after:c>11.6?c-11.6:0, thread:sm(5.4,8.6,Math.log(n)), wide, veil:S.veil, planetFall:c?Math.pow(clamp((c-9.5)/3.4,0,1),3):0};
+   after:c>11.6?c-11.6:0, rip:c>11.55&&!S.gentle?c-11.55:0, thread:sm(5.4,8.6,Math.log(n)), wide, veil:S.veil, planetFall:c?Math.pow(clamp((c-9.5)/3.4,0,1),3):0};
  };
  return S;
 }
