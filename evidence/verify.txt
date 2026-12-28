@@ -1,0 +1,65 @@
+PASS reveal changes the picture  [28.6]
+PASS release restores it exactly (same instant)
+PASS azure appears only when open  [0.01% -> 3.03%]
+PASS no GL error
+PASS still press on the scene reveals; release returns to 0
+PASS camera unchanged by reveal  [0.0e+0]
+PASS drag steers, does not reveal  [turn -0.347, first movement 298 ms after press, reveal 0.00, harness too slow and retried: 424 ms]
+PASS wheel changes distance
+PASS hold button holds
+PASS toggle keeps it open
+PASS no errors, no requests but the file  [1 ]
+PASS first Tab reaches a control or the scene
+PASS yields under load, holds steady in the dead band, recovers  [high@1.00 low@0.67 low@0.67 high@0.97]
+PASS changes grow rarer when a raise keeps failing  [11 of 30 windows]
+PASS quality never touches the simulation
+PASS three real profiles  [{"low":"480x270 T5","medium":"480x270 T6","high":"480x270 T7"}]
+PASS Enter begins
+PASS arrow steers
+PASS S moves away
+PASS Space holds, key-up releases
+PASS reveal alone never starts collapse
+PASS P pauses the simulation
+PASS collapse asks first, focus on "Not now"
+PASS Escape declines
+PASS low, medium, high and Canvas 2D: identical state and camera
+PASS reduced motion honoured from the system, same sequence and input meaning
+PASS reduced motion takes a gentler path
+PASS touch drag steers
+PASS touch hold reveals, lift reverses
+PASS pinch in moves away
+PASS visible targets at least 44 px high
+PASS resize 844x390: buffer follows, controls inside
+PASS resize 390x844: buffer follows, controls inside
+PASS resize 320x568: buffer follows, controls inside
+PASS reveal state survived rotation without error
+PASS pull-out is continuous (largest step per 1/60 s)  [scale 0.0062, turn 0.0014 rad]
+PASS exact final line  [THE STARS DON'T BURN. THEY SURRENDER.]
+PASS final line holds, then leaves
+PASS free exploration follows by itself
+PASS non-canonical label shown
+PASS cause precedes effect: filament gone, then infall at once  [9.00 9.00 11.60]
+PASS radius only ever falls (no outburst)
+PASS star to darkness under 3 s; nothing luminous remains
+PASS collapse cannot be left half-applied
+PASS can steer and travel after the title
+PASS earlier viewpoint can be revisited  [skyguided]
+PASS return gives the whole star back, no reload
+PASS camera position restored
+PASS explore freely mid-journey
+PASS no audio before a gesture
+PASS pause suspends
+PASS resume resumes
+PASS mute suspends
+PASS hidden tab: sound suspended, simulation and frames stopped (emulated event)
+PASS returns without a jump
+PASS azure voice rises with reveal  [0.00 -> 0.62]
+PASS collapse ends in silence
+PASS 5 journeys and 6 mute toggles: one graph, same node count  [112 nodes]
+PASS no errors
+PASS context loss: continues in Canvas 2D from the same state
+PASS context restored: WebGL2 returns, no error
+PASS no WebGL2: starts in Canvas 2D
+PASS fallback: full reveal, collapse, return, outward
+PASS fallback: no errors
+PASS shader failure: Canvas 2D

@@ -1,3 +1,18 @@
+# STARSILK — THE TENSION OF THE ALL
+
+An interactive journey into one star and the filament that holds it. It is a single HTML file that runs offline: download [`Starsilk_The_Tension_of_the_All.html`](Starsilk_The_Tension_of_the_All.html) and open it in a browser.
+
+| Path | Contents |
+| --- | --- |
+| [`Starsilk_The_Tension_of_the_All.html`](Starsilk_The_Tension_of_the_All.html) | The finished work |
+| [`VERIFICATION.md`](VERIFICATION.md) | Tests, performance, sources, canon notes and limits |
+| [`evidence/`](evidence) | Test logs and stills from each act |
+| [`source/`](source) | Modules, build script and tests |
+
+The rest of this repository is still the unmodified project template described below.
+
+---
+
 # Project Template
 
 A framework-neutral starting point for a GitHub project. It pairs an editable static site with issue forms, pull request and release checklists, test automation, and a record of what has been verified.
