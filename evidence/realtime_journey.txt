@@ -1,9 +1,9 @@
-0.9 begin
-89.2 prompt / ideal distance
-97.3 revealed by holding
-102.0 collapse begun
-121.2 returned
-127.3 outward
-174.4 final line
-195.8 free exploration
-frame median/p95, nodes, audio 50.0 150.0 112 running errors 0
+0.6 begin
+88.8 prompt / ideal distance
+96.9 revealed by holding
+101.6 collapse begun
+120.7 returned
+126.8 outward
+169.1 final line
+188.8 free exploration
+frame median/p95, nodes, audio 16.7 16.8 112 running errors 0

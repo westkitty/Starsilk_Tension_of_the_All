@@ -29,7 +29,9 @@ jobs:
       - name: Stage public files
         run: |
           mkdir -p dist-pages
-          install -m 0644 index.html styles.css app.js .nojekyll dist-pages/
+          # The game is one self-contained file; it is the site's front page.
+          install -m 0644 Starsilk_The_Tension_of_the_All.html dist-pages/index.html
+          install -m 0644 source/fonts/OFL.txt .nojekyll dist-pages/
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist-pages
